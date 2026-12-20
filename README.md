@@ -70,4 +70,4 @@ LifeScale/
 
 ## 许可
 
-按需自行添加（如 MIT）。本仓库未附带许可证文件。
+[MIT](LICENSE)
